@@ -1,6 +1,6 @@
 .Nissehue {
 	font-style: normal;
-	background: -webkit-linear-gradient(left, red, dark-red);
+	background: -webkit-linear-gradient(left, #FF0000, #8B0000);
 	-webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
